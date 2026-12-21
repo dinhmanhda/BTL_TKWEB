@@ -109,14 +109,14 @@ Tên tệp và thư mục đều viết thường, không dấu, không khoảng
 
 ## 6. Đã kiểm tra
 
-Chạy thật 20 phép thử trên Google Chrome ở 3 kích thước (1366px, 768px, 375px), ngày 21/12/2026, kết quả **20/20 đạt**. Chi tiết từng bước, kết quả và ảnh: [docs/evidence-index.md](docs/evidence-index.md). Tóm tắt:
+Chạy thật 21 phép thử trên Google Chrome ở 3 kích thước (1366px, 768px, 375px), ngày 21/12/2026, kết quả **21/21 đạt** (sau khi sửa 3 lỗi giao diện tìm thấy trong lúc thử). Chi tiết từng bước, kết quả và ảnh: [docs/evidence-index.md](docs/evidence-index.md). Tóm tắt:
 
 - Menu ngang ở màn rộng; nút **Menu** mở/đóng menu dọc ở 375px, `aria-expanded` đổi đúng.
 - 34 liên kết nội bộ và ảnh trên 6 trang đều trả về 200, không có 404.
 - Không trang nào bị cuộn ngang ở 375px; lưới sản phẩm còn 2 cột.
 - Lọc, tìm, sắp xếp, trạng thái "không có kết quả" và nút "Xóa bộ lọc" chạy đúng.
 - Giỏ hàng còn nguyên sau khi tải lại trang; phí vận chuyển 30.000đ khi đơn dưới 500.000đ, miễn phí từ 500.000đ.
-- Form đặt hàng và form liên hệ báo lỗi dưới từng ô; số điện thoại phải đủ 10 số bắt đầu bằng 0.
+- Form đặt hàng và form liên hệ báo lỗi dưới từng ô; số điện thoại phải đủ 10 số bắt đầu bằng 0; trên điện thoại, ô lỗi đầu tiên hiện rõ dưới header.
 - Không có lỗi JavaScript trên console.
 
 ## 7. Giới hạn / Chưa kiểm tra
@@ -133,5 +133,5 @@ Chạy thật 20 phép thử trên Google Chrome ở 3 kích thước (1366px, 7
 - Font: [Archivo](https://fonts.google.com/specimen/Archivo) và [Be Vietnam Pro](https://fonts.google.com/specimen/Be+Vietnam+Pro) – Google Fonts, giấy phép SIL Open Font License.
 - Biểu tượng (giỏ hàng, xe giao hàng, khiên...) vẽ bằng SVG trực tiếp trong HTML; `favicon.svg` tự vẽ.
 - Ảnh sản phẩm trong `assets/images/products/`: ảnh minh họa dùng cho bài tập, không dùng vào mục đích thương mại.
-- Có sử dụng AI (Claude) để viết tài liệu bàn giao, viết kịch bản kiểm thử tự động, vẽ wireframe và gợi ý 2 chỗ sửa giao diện. Chi tiết và phần sinh viên tự làm: [docs/AI_LOG.md](docs/AI_LOG.md).
+- Có sử dụng AI (Claude) để viết tài liệu bàn giao, viết kịch bản kiểm thử tự động, vẽ wireframe và gợi ý 3 chỗ sửa giao diện. Chi tiết và phần sinh viên tự làm: [docs/AI_LOG.md](docs/AI_LOG.md).
 - Repository không chứa mật khẩu, token, email hay thông tin cá nhân ngoài họ tên, mã sinh viên và lớp.

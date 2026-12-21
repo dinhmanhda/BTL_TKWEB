@@ -135,7 +135,8 @@ with sync_playwright() as p:
         sub2, "229.000đ" in sub2 and "30.000đ" in sub2 and "259.000đ" in sub2)
     pg.click("text=Đặt hàng")
     errs = [e for e in pg.locator(".field-error").all_inner_texts() if e]
-    pg.screenshot(path=f"{OUT}/07-dat-hang-loi.png", full_page=True)
+    pg.wait_for_timeout(800)
+    pg.screenshot(path=f"{OUT}/07-dat-hang-loi.png")
     rec("R5", "Bấm 'Đặt hàng' khi để trống form", "Hiện lỗi dưới từng ô, không đặt hàng",
         f"{len(errs)} lỗi: {errs}", len(errs) == 3, "07-dat-hang-loi.png")
     pg.fill("#ten", "Nguyễn Văn A")
@@ -161,7 +162,8 @@ with sync_playwright() as p:
     pg.fill("#noi-dung-tin", "ngắn")
     pg.click("#form-lien-he button[type=submit]")
     e1 = [e for e in pg.locator(".field-error").all_inner_texts() if e]
-    pg.screenshot(path=f"{OUT}/09-lien-he-loi.png", full_page=True)
+    pg.wait_for_timeout(800)
+    pg.screenshot(path=f"{OUT}/09-lien-he-loi.png")
     pg.fill("#email", "lan@abc.com")
     pg.fill("#noi-dung-tin", "Cho mình hỏi áo hoodie size M còn không?")
     pg.click("#form-lien-he button[type=submit]")
@@ -207,6 +209,22 @@ with sync_playwright() as p:
     rec("R2", "Mở 6 trang ở 375px, đo chiều rộng cuộn; đếm cột lưới sản phẩm",
         "Không trang nào rộng quá 375px; lưới sản phẩm còn 2 cột",
         f"scrollWidth: {over}; số cột = {cols}", all(v <= 375 for v in over.values()) and cols == 2, "10-san-pham-mobile.png")
+    # L3: ô lỗi đầu tiên không bị header dính che sau khi bấm Đặt hàng
+    mp.goto(BASE + "chi-tiet-san-pham.html?id=hoodie-xam")
+    mp.wait_for_timeout(250)
+    mp.click("text=Thêm vào giỏ hàng")
+    mp.goto(BASE + "gio-hang.html")
+    mp.wait_for_timeout(300)
+    mp.click("#form-dat-hang button[type=submit]")
+    mp.wait_for_timeout(1200)
+    hb = mp.eval_on_selector(".site-header", "e=>e.getBoundingClientRect().bottom")
+    lt = mp.eval_on_selector("label[for=ten]", "e=>e.getBoundingClientRect().top")
+    foc = mp.evaluate("document.activeElement.id")
+    mp.screenshot(path=f"{OUT}/15-loi-o-bi-che-sau.png")
+    rec("R5", "375px: giỏ có hàng, bấm 'Đặt hàng' khi để trống form",
+        "Con trỏ về ô 'Họ và tên'; nhãn và ô nằm dưới header dính, không bị che",
+        f"Ô đang focus = #{foc}; đáy header = {hb:.0f}px, đỉnh nhãn 'Họ và tên' = {lt:.0f}px",
+        foc == "ten" and lt >= hb, "15-loi-o-bi-che-sau.png")
     m.close()
 
     # Tablet

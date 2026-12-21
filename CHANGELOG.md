@@ -6,14 +6,15 @@ Release note của phiên bản bàn giao bài tập lớn A3.
 
 **Thay đổi**
 - Thêm bộ tài liệu bàn giao: `README.md` (8 mục), `CHANGELOG.md`, `docs/evidence-index.md`, `docs/AI_LOG.md`.
-- Thêm wireframe màn hình rộng/hẹp và 14 ảnh chụp minh chứng trong `docs/images/`.
+- Thêm wireframe màn hình rộng/hẹp và 16 ảnh chụp minh chứng trong `docs/images/`.
 - Thêm kịch bản kiểm thử `tests/run_tests.py`.
 - Sửa L1: khoảng cách giữa tiêu đề "Thông tin nhận hàng" và form ở giỏ hàng (`js/main.js`, `css/pages.css`).
 - Sửa L2: nhãn ẩn ở trang Sản phẩm dùng lớp `.sr-only` thay cho style viết thẳng (`san-pham.html`, `css/style.css`).
+- Sửa L3: trên điện thoại, ô lỗi đầu tiên của form không còn bị header dính che khi trang cuộn tới (`css/reset.css`, `scroll-padding-top`).
 - Bỏ thư mục rỗng `docs/screenshots/`, ảnh minh chứng đặt ở `docs/images/` (viết thường).
 
 **Đã kiểm tra**
-- 20 phép thử ở 1366px, 768px, 375px trên Chrome: 20/20 đạt (xem `docs/evidence-index.md`).
+- 21 phép thử ở 1366px, 768px, 375px trên Chrome: 21/21 đạt (xem `docs/evidence-index.md`).
 - 34 liên kết nội bộ và ảnh không có lỗi 404; không có lỗi JavaScript trên console.
 
 **Chưa kiểm tra**
