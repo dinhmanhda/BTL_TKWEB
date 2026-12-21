@@ -188,7 +188,7 @@
         '<div><dt>Vận chuyển</dt><dd>' + (ship ? money(ship) : "Miễn phí") + '</dd></div>' +
         '<div class="total"><dt>Tổng cộng</dt><dd>' + money(sub + ship) + '</dd></div></dl>' +
         '<p class="form-hint">Miễn phí vận chuyển cho đơn từ ' + money(FREE_SHIP) + '.</p></div>' +
-        '<h2 style="margin-top:2rem">Thông tin nhận hàng</h2>' + orderForm() + '</aside></div>';
+        '<h2 class="form-title">Thông tin nhận hàng</h2>' + orderForm() + '</aside></div>';
       bindOrderForm(sub + ship);
     }
 
