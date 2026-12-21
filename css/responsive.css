@@ -1,0 +1,38 @@
+/* responsive.css - màn hình rộng là mặc định, thu hẹp dần */
+@media (max-width:1000px){
+  .denim-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .menu-toggle{display:inline-block}
+  .cart-link{margin-left:0}
+  .header-inner{gap:1rem}
+  .brand{margin-right:auto}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);margin:0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem}
+  .main-nav a{display:block;padding:.7rem 0}
+  .hero-grid{grid-template-columns:1fr}
+  .detail-grid{grid-template-columns:1fr}
+  .cart-layout{grid-template-columns:1fr}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .category-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-list{grid-template-columns:repeat(2,1fr)}
+  .review-list{grid-template-columns:1fr}
+  .topbar span:last-child{display:none}
+}
+@media (max-width:560px){
+  .cart-label{position:absolute;left:-999px}
+  .container{width:calc(100% - 2rem)}
+  .product-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem 1rem}
+  .denim-band .product-grid{grid-template-columns:repeat(2,1fr)}
+  .denim-band .product-grid .card:nth-child(3){display:none}
+  .hero-photos{grid-template-columns:repeat(2,1fr)}
+  .hero-photo:nth-child(3){display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .cart-row{grid-template-columns:72px 1fr}
+  .cart-row img{width:72px}
+  .cart-row .line-total{grid-column:2;text-align:left}
+  .trust-list{grid-template-columns:1fr}
+}

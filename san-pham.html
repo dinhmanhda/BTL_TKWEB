@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sản phẩm | Đà Wear</title>
+  <meta name="description" content="Danh sách quần áo tại Đà Wear: lọc theo danh mục, tìm theo tên, sắp xếp theo giá.">
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#noi-dung">Bỏ qua điều hướng</a>
+  <div class="topbar"><span>Miễn phí vận chuyển cho đơn từ 500.000đ</span><span>Đổi size trong 7 ngày</span></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Đà Wear, về trang chủ"><span class="brand-mark" aria-hidden="true"></span>Đà Wear</a>
+      <nav id="menu-chinh" class="main-nav" aria-label="Điều hướng chính"><ul><li><a href="index.html">Trang chủ</a></li><li><a href="san-pham.html" aria-current="page">Sản phẩm</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html">Liên hệ</a></li></ul></nav>
+      <a class="cart-link" href="gio-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-label">Giỏ hàng</span> <span class="cart-count" id="cart-count">0</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-chinh">Menu</button>
+    </div>
+  </header>
+  <main id="noi-dung">
+    <div class="container">
+      <div class="page-title"><h1>Tất cả sản phẩm</h1><p>Chọn danh mục, tìm theo tên hoặc sắp xếp theo giá.</p></div>
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="Lọc theo danh mục">
+          <button type="button" class="chip" data-cat="all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="chip" data-cat="ao-thun" aria-pressed="false">Áo thun</button>
+          <button type="button" class="chip" data-cat="ao-so-mi" aria-pressed="false">Áo sơ mi</button>
+          <button type="button" class="chip" data-cat="ao-khoac" aria-pressed="false">Áo khoác</button>
+          <button type="button" class="chip" data-cat="quan-vay" aria-pressed="false">Quần và váy</button>
+        </div>
+        <div class="toolbar-right">
+          <label class="visually-label" for="tim-kiem" style="position:absolute;left:-999px">Tìm sản phẩm</label>
+          <input class="field" id="tim-kiem" type="search" placeholder="Tìm theo tên sản phẩm">
+          <label for="sap-xep" style="position:absolute;left:-999px">Sắp xếp</label>
+          <select class="field" id="sap-xep">
+            <option value="mac-dinh">Mặc định</option>
+            <option value="gia-tang">Giá thấp đến cao</option>
+            <option value="gia-giam">Giá cao đến thấp</option>
+          </select>
+        </div>
+      </div>
+      <p class="result-count" id="so-ket-qua" role="status"></p>
+      <div class="product-grid" id="luoi-san-pham"><noscript><p>Cần bật JavaScript để hiển thị danh sách sản phẩm.</p></noscript></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Đà Wear</a><p>Quần áo mặc hằng ngày cho nam và nữ: áo thun, sơ mi, áo khoác, quần và váy. Chất liệu rõ ràng, size cụ thể.</p></div>
+      <div><h2>Mua sắm</h2><ul>
+        <li><a href="san-pham.html?cat=ao-thun">Áo thun</a></li><li><a href="san-pham.html?cat=ao-so-mi">Áo sơ mi</a></li>
+        <li><a href="san-pham.html?cat=ao-khoac">Áo khoác</a></li><li><a href="san-pham.html?cat=quan-vay">Quần và váy</a></li></ul></div>
+      <div><h2>Hỗ trợ</h2><ul><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html">Chính sách đổi trả</a></li><li><a href="lien-he.html">Cách chọn size</a></li><li><a href="gio-hang.html">Giỏ hàng</a></li></ul></div>
+      <div><h2>Liên hệ</h2><address>Hà Nội<br>0900 000 000<br>8:00 - 21:00 mỗi ngày</address></div>
+    </div>
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

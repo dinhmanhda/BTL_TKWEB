@@ -1,0 +1,132 @@
+/* pages.css - style riêng từng trang */
+.section{padding-top:4.5rem}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.8rem}
+.section-head a{font-weight:600}
+.page-title{padding:3rem 0 2rem}
+.page-title p{color:var(--muted);max-width:60ch;margin-top:.6rem}
+.band-wash{background:var(--wash)}
+
+/* Trang chủ: hero */
+.hero{background:var(--wash);padding:3.5rem 0 4rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:3rem;align-items:center}
+.hero-text p{font-size:1.1rem;color:var(--muted);max-width:44ch;margin:1.2rem 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:start}
+.hero-photo{display:block;background:#fff;text-decoration:none;color:var(--ink);border:1px solid #D9E0EA}
+.hero-photo:nth-child(2){margin-top:2.2rem}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-cap{display:block;padding:.6rem .8rem .8rem;font-size:.9rem;border-top:2px dashed var(--stitch)}
+.hero-cap b{display:block;font-weight:600;line-height:1.3;margin-bottom:.15rem}
+
+/* Dải cam kết */
+.trust{border-bottom:1px solid var(--line)}
+.trust-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;padding:1.6rem 0}
+.trust-list li{display:flex;gap:.8rem;align-items:flex-start;color:var(--ink)}
+.trust-list .icon{width:1.7rem;height:1.7rem;color:var(--denim);margin-top:.15rem}
+.trust-list b{display:block;font-weight:600;font-size:.95rem}
+.trust-list span{color:var(--muted);font-size:.88rem}
+
+/* Danh mục */
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.category-tile{display:block;text-decoration:none;color:var(--ink);position:relative;border:1px solid #E6EAF0}
+.category-tile img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.category-tile span{position:absolute;left:0;bottom:0;right:0;background:var(--ink);color:#fff;font-family:var(--font-display);font-weight:700;padding:.75rem 1rem;border-top:2px dashed var(--stitch)}
+.category-tile:hover span{background:var(--denim)}
+
+/* Khối denim */
+.denim-band{background:var(--ink);color:#fff;margin-top:5rem;padding:4rem 0;border-top:4px dashed var(--stitch)}
+.denim-grid{display:grid;grid-template-columns:1fr 2.2fr;gap:3rem;align-items:center}
+.denim-band h2{color:#fff;font-size:clamp(1.8rem,3.5vw,2.6rem)}
+.denim-band p{color:#C9D3E3;margin:1rem 0 1.6rem;max-width:36ch}
+.denim-band .product-grid{grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.denim-band .card-media{border-color:transparent}
+.denim-band .card-meta,.denim-band .old-price{color:#AEB9CE}
+.denim-band .card-title a,.denim-band .price{color:#fff}
+.denim-band .dots .swatch{border-color:rgba(255,255,255,.5)}
+
+/* Nhận xét */
+.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.review{border-top:2px dashed var(--stitch);padding-top:1.2rem}
+.review-head{display:flex;gap:.8rem;align-items:center;margin-bottom:.8rem}
+.review-head img{width:48px;height:48px;border-radius:50%}
+.review-head b{display:block;color:var(--ink)}
+.review-head span{color:var(--muted);font-size:.88rem}
+.stars{color:#B7791F;letter-spacing:.1em;margin-bottom:.4rem}
+.review p{max-width:46ch}
+.fine-print{color:var(--muted);font-size:.85rem;margin-top:1.4rem}
+
+/* Danh sách sản phẩm */
+.toolbar{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;margin-bottom:1.5rem}
+.filter-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:.45rem 1.1rem;cursor:pointer;font-weight:500;color:var(--text)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar-right{display:flex;gap:.8rem;flex-wrap:wrap}
+.field{border:1px solid var(--line);border-radius:var(--radius);padding:.55rem .8rem;background:#fff;min-width:0}
+.result-count{color:var(--muted);margin-bottom:1.2rem}
+.empty{padding:3rem 0}
+.empty p{color:var(--muted);margin:.6rem 0 1.2rem}
+
+/* Chi tiết sản phẩm */
+.breadcrumb{padding:1.6rem 0 1.2rem;font-size:.9rem;color:var(--muted)}
+.breadcrumb a{color:var(--muted)}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.detail-media{background:#fff;border:1px solid #E6EAF0;position:relative}
+.detail-media img{width:100%}
+.detail-info h1{font-size:clamp(1.8rem,3.5vw,2.4rem)}
+.detail-price{font-size:1.5rem;font-weight:700;color:var(--ink);margin:.6rem 0 1rem}
+.detail-info p{max-width:60ch}
+fieldset{border:0;padding:0;margin:1.4rem 0 0;min-width:0}
+legend{font-weight:600;color:var(--ink);padding:0;margin-bottom:.5rem}
+.option-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.option{position:relative}
+.option input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.option span{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:var(--radius);padding:.5rem 1rem;min-width:3rem;justify-content:center}
+.option input:checked+span{border:2px solid var(--ink);padding:calc(.5rem - 1px) calc(1rem - 1px);font-weight:600}
+.option input:focus-visible+span{outline:3px solid var(--denim);outline-offset:2px}
+.swatch{width:1rem;height:1rem;border-radius:50%;border:1px solid rgba(0,0,0,.3);display:inline-block}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.qty button{width:2.6rem;height:2.6rem;border:0;background:none;cursor:pointer;font-size:1.2rem}
+.qty button:hover{background:var(--wash)}
+.qty output{min-width:2.4rem;text-align:center;font-weight:600}
+.buy-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.6rem}
+.notice{margin-top:1rem;min-height:1.6rem;color:var(--ok);font-weight:600}
+.spec-list{margin-top:2rem;border-top:2px dashed var(--stitch)}
+.spec-list div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.spec-list dt{color:var(--muted)}
+.size-table{border-collapse:collapse;margin-top:1.4rem;width:100%;max-width:440px;font-size:.95rem}
+.size-table th,.size-table td{border-bottom:1px solid var(--line);padding:.5rem .6rem;text-align:left}
+.size-table caption{text-align:left;font-weight:600;color:var(--ink)}
+
+/* Giỏ hàng */
+.cart-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:start}
+.cart-row{display:grid;grid-template-columns:96px 1fr auto;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);align-items:center}
+.cart-row img{background:#fff;border:1px solid #E6EAF0;width:96px;aspect-ratio:4/5;object-fit:cover}
+.cart-row h3 a{color:var(--ink);text-decoration:none}
+.cart-row .variant{color:var(--muted);font-size:.9rem}
+.cart-row .line-total{font-weight:700;color:var(--ink);text-align:right}
+.link-btn{background:none;border:0;padding:0;color:var(--denim);text-decoration:underline;cursor:pointer;margin-left:.8rem}
+.summary{background:var(--wash);padding:1.5rem;border-top:3px dashed var(--stitch)}
+.summary dl div{display:flex;justify-content:space-between;padding:.35rem 0}
+.summary .total{font-weight:800;font-size:1.2rem;border-top:1px solid var(--line);margin-top:.5rem;padding-top:.8rem;color:var(--ink)}
+.order-confirm{border:2px dashed var(--stitch);padding:1.5rem;background:#fff}
+
+/* Form */
+.form{display:grid;gap:1rem}
+.form label{display:block;font-weight:600;color:var(--ink);margin-bottom:.3rem}
+.form input,.form select,.form textarea{width:100%;border:1px solid #9AA6BA;border-radius:var(--radius);padding:.65rem .8rem;background:#fff}
+.form textarea{min-height:120px;resize:vertical}
+.field-error{color:var(--danger);font-size:.9rem;min-height:1.2rem;margin-top:.2rem}
+.form [aria-invalid="true"]{border-color:var(--danger);border-width:2px}
+.form-hint{color:var(--muted);font-size:.9rem}
+
+/* Giới thiệu và liên hệ */
+.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.about-grid p+p{margin-top:1rem}
+.values li{padding:1rem 0;border-bottom:1px solid var(--line)}
+.values strong{color:var(--ink);display:block}
+.info-list dt{font-weight:600;color:var(--ink);margin-top:1rem}
+details{border-bottom:1px solid var(--line);padding:.9rem 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin-top:.6rem;color:var(--muted);max-width:60ch}
+.demo-note{margin-top:2rem;padding:1rem 1.2rem;background:var(--wash);border-left:4px solid var(--stitch);font-size:.95rem}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liên hệ | Đà Wear</title>
+  <meta name="description" content="Thông tin liên hệ, chính sách đổi trả, vận chuyển và thanh toán của Đà Wear.">
+  <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#noi-dung">Bỏ qua điều hướng</a>
+  <div class="topbar"><span>Miễn phí vận chuyển cho đơn từ 500.000đ</span><span>Đổi size trong 7 ngày</span></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Đà Wear, về trang chủ"><span class="brand-mark" aria-hidden="true"></span>Đà Wear</a>
+      <nav id="menu-chinh" class="main-nav" aria-label="Điều hướng chính"><ul><li><a href="index.html">Trang chủ</a></li><li><a href="san-pham.html">Sản phẩm</a></li><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html" aria-current="page">Liên hệ</a></li></ul></nav>
+      <a class="cart-link" href="gio-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-label">Giỏ hàng</span> <span class="cart-count" id="cart-count">0</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-chinh">Menu</button>
+    </div>
+  </header>
+  <main id="noi-dung">
+    <div class="container">
+      <div class="page-title"><h1>Liên hệ</h1><p>Hỏi về size, đơn hàng hoặc đổi trả. Chúng tôi trả lời trong giờ làm việc.</p></div>
+      <div class="contact-grid">
+        <div>
+          <h2>Gửi tin nhắn</h2>
+          <form class="form" id="form-lien-he" novalidate style="margin-top:1rem">
+            <div><label for="ten">Họ và tên</label><input id="ten" name="ten" type="text" autocomplete="name" aria-describedby="loi-ten"><p class="field-error" id="loi-ten"></p></div>
+            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="loi-email"><p class="field-error" id="loi-email"></p></div>
+            <div><label for="noi-dung-tin">Nội dung</label><textarea id="noi-dung-tin" name="noi-dung" aria-describedby="loi-noi-dung-tin"></textarea><p class="field-error" id="loi-noi-dung-tin"></p></div>
+            <button class="btn btn-stitch" type="submit">Gửi tin nhắn</button>
+            <p id="ket-qua-lien-he" role="status" style="color:var(--ok);font-weight:600"></p>
+          </form>
+          <dl class="info-list">
+            <dt>Địa chỉ</dt><dd>Hà Nội</dd>
+            <dt>Điện thoại</dt><dd>0900 000 000</dd>
+            <dt>Giờ làm việc</dt><dd>8:00 - 21:00 mỗi ngày</dd>
+          </dl>
+        </div>
+        <div>
+          <h2>Chính sách</h2>
+          <details open><summary>Đổi trả</summary><p>Đổi size hoặc màu trong 7 ngày kể từ ngày nhận, khi sản phẩm còn nguyên tem mác, chưa giặt và chưa qua sử dụng.</p></details>
+          <details><summary>Vận chuyển</summary><p>Miễn phí cho đơn từ 500.000đ. Đơn nhỏ hơn tính 30.000đ. Thời gian giao dự kiến 2 đến 4 ngày làm việc.</p></details>
+          <details><summary>Thanh toán</summary><p>Thanh toán khi nhận hàng hoặc chuyển khoản ngân hàng.</p></details>
+          <details><summary>Cách chọn size</summary><p>Đo vòng ngực (áo) hoặc vòng eo (quần), đối chiếu với bảng size ở trang chi tiết sản phẩm. Nếu nằm giữa hai size, chọn size lớn hơn.</p></details>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Đà Wear</a><p>Quần áo mặc hằng ngày cho nam và nữ: áo thun, sơ mi, áo khoác, quần và váy. Chất liệu rõ ràng, size cụ thể.</p></div>
+      <div><h2>Mua sắm</h2><ul>
+        <li><a href="san-pham.html?cat=ao-thun">Áo thun</a></li><li><a href="san-pham.html?cat=ao-so-mi">Áo sơ mi</a></li>
+        <li><a href="san-pham.html?cat=ao-khoac">Áo khoác</a></li><li><a href="san-pham.html?cat=quan-vay">Quần và váy</a></li></ul></div>
+      <div><h2>Hỗ trợ</h2><ul><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="lien-he.html">Chính sách đổi trả</a></li><li><a href="lien-he.html">Cách chọn size</a></li><li><a href="gio-hang.html">Giỏ hàng</a></li></ul></div>
+      <div><h2>Liên hệ</h2><address>Hà Nội<br>0900 000 000<br>8:00 - 21:00 mỗi ngày</address></div>
+    </div>
+   
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
